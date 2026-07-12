@@ -1,0 +1,29 @@
+[project]
+name = "hello-world-web-server"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "benny.tam",email = "bennyphtam@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi (>=0.139.0,<0.140.0)",
+    "sqlalchemy (>=2.0.51,<3.0.0)",
+    "alembic (>=1.18.5,<2.0.0)",
+    "pydantic (>=2.13.4,<3.0.0)",
+    "uvicorn (>=0.50.2,<0.51.0)",
+    "psycopg2-binary (>=2.9.12,<3.0.0)",
+    "pydantic-settings (>=2.14.2,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ruff (>=0.15.20,<0.16.0)",
+    "mypy (>=2.1.0,<3.0.0)"
+]
